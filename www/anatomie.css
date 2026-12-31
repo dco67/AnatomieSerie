@@ -1,0 +1,73 @@
+:root { --pa-ink: #15273b; --pa-teal: #166861; --pa-muted: #4a6173; }
+body { background: #f3f6f8; color: var(--pa-ink); font-size: 17px; }
+.sidebar label, .sidebar .form-control, .sidebar .selectize-input, .table { font-size: 1rem; }
+.navbar { border-bottom: 1px solid #c5d2dc; }
+.navbar-brand { font-weight: 750; letter-spacing: -.025em; }
+.intro-panel { max-width: 75rem; margin: 1rem auto; }
+.intro-hero {
+  color: #f6fbff; background: #142f48;
+  padding: clamp(1.6rem, 4vw, 3rem);
+  border-radius: .85rem; margin-bottom: 1.15rem;
+}
+.intro-hero h1 { max-width: 22ch; margin-bottom: .85rem; font-weight: 750; letter-spacing: -.04em; }
+.intro-hero p { max-width: 65ch; color: #dcf0f4; font-size: 1.12rem; }
+.intro-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.25rem; }
+.intro-actions .btn-primary { background: #09736c; border-color: #459d95; }
+.atelier-note { padding: .75rem 1rem; margin: .8rem 0; border-left: .25rem solid #23827b; background: #ecf6f4; }
+.atelier-lecture { padding: .85rem 1rem; margin: .8rem 0; border-left: .25rem solid #23827b; background: #ecf6f4; }
+.atelier-lecture h5 { margin: 0 0 .6rem; color: #164f4a; font-weight: 700; }
+.atelier-lecture ul { margin: 0; padding-left: 1.25rem; }
+.atelier-lecture li + li { margin-top: .35rem; }
+.atelier-instruction { max-width: 82ch; color: #304259; }
+.atelier-status { color: #344a60; font-variant-numeric: tabular-nums; margin: .6rem 0; }
+.atelier-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin: .7rem 0; }
+.atelier-subhead { margin: .65rem 0; font-weight: 700; }
+.atelier-ordre { display: grid; grid-template-columns: repeat(3,minmax(4rem,1fr)); gap: .45rem; }
+.atelier-ordre .shiny-input-container { width: 100%; margin-bottom: .45rem; }
+.atelier-table { overflow-x: auto; }
+.atelier-table table { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.atelier-table td { text-align: right; }
+.atelier-table td:first-child { text-align: left; }
+.atelier-grille-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20.5rem), 1fr));
+  gap: .85rem;
+  width: 100%;
+  max-width: 52rem;
+  align-self: center;
+  margin: .5rem auto;
+}
+.atelier-grille-figures > .shiny-plot-output { min-width: 0; min-height: 285px; max-width: 32rem; justify-self: center; }
+.atelier-figure-stl { width: 100%; max-width: 52rem; margin-inline: auto; }
+.atelier-mission { max-width: 56rem; margin: 1rem auto; }
+.atelier-mission li { margin: .45rem 0; }
+details { margin: .65rem 0; }
+summary { color: var(--pa-teal); font-weight: 670; }
+@media (max-width: 640px) {
+  .intro-hero { border-radius: .55rem; }
+  .nav .nav-link { padding: .55rem .6rem; }
+}
+/* Ajouts propres à Processus aléatoires */
+.atelier-modele { font-size: 1.2rem; font-variant-numeric: tabular-nums; margin: .2rem 0 .4rem; }
+.atelier-modele .nom { font-weight: 700; color: #164f4a; margin-right: .6rem; }
+.atelier-etat { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .3rem; }
+.atelier-pastille { padding: .15rem .6rem; border-radius: 1rem; font-size: .95rem; background: #e7eef2; color: #2b3f52; }
+.atelier-pastille.ok { background: #dcefe9; color: #134b44; }
+.atelier-pastille.alerte { background: #fbe7da; color: #7a3410; }
+.atelier-verdict { padding: .85rem 1rem; margin: .8rem 0; border-left: .25rem solid #ac592a; background: #fbf1ea; }
+.atelier-verdict.juste { border-left-color: #23827b; background: #ecf6f4; }
+.atelier-score { font-size: 1.05rem; color: #344a60; margin: .4rem 0; }
+.sidebar .accordion-button { font-size: 1rem; font-weight: 650; }
+.irs--shiny .irs-single, .irs--shiny .irs-min, .irs--shiny .irs-max { font-size: .85rem; }
+.atelier-decouvrir { max-width: 80rem; margin: 1rem auto; }
+.atelier-decouvrir details { margin: .3rem 1rem .9rem; }
+.atelier-decouvrir details p { margin-top: .5rem; }
+.atelier-grille-obs { list-style: none; padding: 0; margin: .4rem 0; }
+.atelier-grille-obs li { padding: .55rem .8rem; margin: .4rem 0; border-radius: .4rem; border-left: .25rem solid #9aa9b5; background: #eef2f5; }
+.atelier-grille-obs li.juste { border-left-color: #23827b; background: #ecf6f4; }
+.atelier-grille-obs li.manque, .atelier-grille-obs li.en_trop { border-left-color: #ac592a; background: #fbf1ea; }
+.atelier-grille-obs li.discutable { border-left-color: #8a7a2c; background: #f7f3e3; }
+.atelier-grille-obs .titre { font-weight: 700; margin-right: .4rem; }
+.atelier-fiche { color: #304259; margin: .2rem 0 .6rem; }
+.atelier-observer { max-width: 84rem; margin: 1rem auto; }
+.checkbox label { font-size: 1.02rem; }
